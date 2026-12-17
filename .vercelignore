@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+
+# Production config files
+.next/cache/
+
+# Source control
+.git/
+.gitignore
+
+# Dev files
+README.md
+LICENSE
+CHANGELOG.md
+tsconfig.tsbuildinfo
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test files
+__tests__/
+*.test.{ts,tsx,js,jsx}
+coverage/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment files (keep .env.example if exists)
+.env.local
+.env.*.local
+.env.development
+.env.test
